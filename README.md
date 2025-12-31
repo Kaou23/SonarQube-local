@@ -5,6 +5,9 @@
 Ce projet démontre l'analyse de code statique avec **SonarQube** pour un projet Java Spring Boot. L'objectif est de vérifier la qualité du code en utilisant les métriques SonarQube (Quality Gate, Bugs, Vulnerabilities, Code Smells, etc.).
 
 ---
+<img width="1366" height="685" alt="Capture d’écran 2025-12-31 193212" src="https://github.com/user-attachments/assets/32df2717-334e-472b-8731-161d329d6376" />
+<img width="732" height="426" alt="Capture d’écran 2025-12-31 193922" src="https://github.com/user-attachments/assets/46317aca-3cce-4ead-860b-c032bf5d2cee" />
+<img width="1366" height="693" alt="Capture d’écran 2025-12-31 194020" src="https://github.com/user-attachments/assets/d3f7b463-2c82-4c1e-959d-ab421b916225" />
 
 ## 🚀 Démarrage Rapide
 
